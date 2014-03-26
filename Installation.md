@@ -6,6 +6,8 @@ To download them, simply choose the format, zip or tar.gz, and unpack them local
 
 ### Installation
 
+To install CLASS wrapper, please look at the [wiki of CLASS](https://github.com/lesgourg/class_public/wiki/Installation)
+
 Whichever method you choose to download the code, you can now go to the montepython folder.
 
 ~~~ code
