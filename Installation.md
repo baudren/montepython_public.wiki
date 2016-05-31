@@ -23,7 +23,8 @@ montepython]$ cp default.conf.template default.conf
 montepython]$ favorite-editor default.conf
 ~~~
 
-and replace the paths in there to match your local configuration. Note that you can have several configuration files in your `montepython/` folder, but that by default, `default.conf` is read. If you want to specify another one, you should run the code with the flag `-conf other.conf`.
+and replace the paths in there to match your local configuration. The only one needed by default is the path to the Boltzmann code: `path['cosmo']`. If you have no intention to use the Planck likelihood, then no need to isntall it nor to specify its path in `path['clik']`.
+Note that you can have several configuration files in your `montepython/` folder, but that by default, `default.conf` is read. If you want to specify another one, you should run the code with the flag `-conf other.conf`.
 
 To test if the installation succeeded, run
 
