@@ -6,7 +6,7 @@ To download them, simply choose the format, zip or tar.gz, and unpack them local
 
 ### Installation
 
-To install CLASS wrapper, please look at the [wiki of CLASS](https://github.com/lesgourg/class_public/wiki/Installation)
+Of course, you need to have set up a cosmological module to work with, most probably [CLASS](http://class-code.net). If you have not done so yet, please install CLASS and its python wrapper as explained in [wiki of CLASS](https://github.com/lesgourg/class_public/wiki/Installation).
 
 Whichever method you choose to download the code, you can now go to the montepython folder.
 
