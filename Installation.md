@@ -6,7 +6,7 @@ _It is encouraged to actually use the Github link, as it provides additional inf
 
 ### Prerequisites
 
-Since MontePyhton is a python code, you don't need to compile it or to follow complicated installation steps: just do bthe few things described in the next section and you are ready to run. However there are prerequistes: having installed a cosmological module to work with (most probably [CLASS](http://class-code.net)), having a correct version of python, and having a few commonly used python modules (scipy, numpy) correctly installed. If this is the case, the steps below will work immediately, otherwise first look at the detailed "Installation Guide" of the MontePython [official documentation](http://monte-python.readthedocs.io).
+Since MontePyhton is a python code, you don't need to compile it or to follow complicated installation steps: just do the few things described in the next section and you are ready to run. However there are prerequistes: having installed a cosmological module to work with (most probably [CLASS](http://class-code.net)), having a correct version of python, and having a few commonly used python modules (scipy, numpy) correctly installed. If this is the case, the steps below will work immediately, otherwise first look at the detailed "Installation Guide" of the MontePython [official documentation](http://monte-python.readthedocs.io).
 
 ### Installation
 
