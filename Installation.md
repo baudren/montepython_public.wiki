@@ -4,9 +4,11 @@ You can find the latest release either on the [official webpage](http://baudren.
 
 To download them, simply choose the format, zip or tar.gz, and unpack them locally.
 
-### Installation
+### Prerequisites
 
-Of course, you need to have set up a cosmological module to work with, most probably [CLASS](http://class-code.net). If you have not done so yet, please install CLASS and its python wrapper as explained in [wiki of CLASS](https://github.com/lesgourg/class_public/wiki/Installation).
+Since MontePyhton is a python code, you don't need to compile it or to follow complicated installation steps: just follow the few steps described in the next section and you are ready to run. However there are prerequistes: having installed a cosmological module to work with (most probably [CLASS](http://class-code.net)), having a correct version of python, and having a few commonly used python modules (scipy, numpy) correctly installed. If this is the case, the steps below will work immediately, otherwise first look at the detailed "Installation guide" of the MontePython [official documentation](http://monte-python.readthedocs.io).
+
+### Installation
 
 Whichever method you choose to download the code, you can now go to the montepython folder.
 
