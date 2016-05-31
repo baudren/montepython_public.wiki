@@ -1,6 +1,6 @@
 ### Download
 
-You can find the latest release either on the [official webpage](http://montepython.net) or directly on [Github](https://github.com/baudren/montepython/releases). It is encouraged to actually use the Github link, as it provides additional information. You can access all versions (since the passage from svn to git), and see their commit message (by clicking on the three dots `...` next to the release number).
+You can find the latest release either on the [official webpage](http://montepython.net) or directly on [Github](https://github.com/baudren/montepython_public/releases). It is encouraged to actually use the Github link, as it provides additional information. You can access all versions (since the passage from svn to git), and see their commit message (by clicking on the three dots `...` next to the release number).
 
 To download them, simply choose the format, zip or tar.gz, and unpack them locally.
 
