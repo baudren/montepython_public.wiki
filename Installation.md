@@ -28,5 +28,3 @@ To test if the installation succeeded, run
 ~~~ code
 montepython]$ python montepython/MontePython.py -o test -p example.param -N 10
 ~~~
-
-Of course, you need to have set up a cosmological module to work with, most probably [CLASS](http://class-code.net), and installed its Python wrapper.
