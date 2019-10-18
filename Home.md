@@ -1,5 +1,5 @@
 THIS GITHUB REPOSITORY IS THE FORMER MONTE PYTHON PUBLIC REPOSITORY!
-SINCE APRIL 2018 AND VERSION 3.0 THE REPOSITORY HAS MOVED TO https://github.com/brinckmann/montepython_public/releases
+SINCE APRIL 2018 AND VERSION 3.0 THE REPOSITORY HAS MOVED TO https://github.com/brinckmann/montepython_public
 
 
 Monte Python, Public Wiki!
